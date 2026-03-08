@@ -1,0 +1,36 @@
+{
+  "name": "FX APEX Ultra — ICT/SMC AI Bot",
+  "short_name": "FX APEX",
+  "description": "ICT/SMC AI Forex Bot — 28 pairs, TradingView sync, Chrome push alerts, 85%+ win rate",
+  "start_url": "/",
+  "id": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#020B18",
+  "theme_color": "#020B18",
+  "scope": "/",
+  "lang": "en-US",
+  "categories": ["finance", "utilities", "business"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' fill='%23020B18'/%3E%3Cpolygon points='96,12 180,54 180,138 96,180 12,138 12,54' fill='%23020B18' stroke='%2300E5FF' stroke-width='3'/%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='0'%3E%3Cstop offset='0' stop-color='%2300E5FF'/%3E%3Cstop offset='1' stop-color='%2300FF87'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ctext x='96' y='110' text-anchor='middle' font-family='monospace' font-size='56' font-weight='900' fill='url(%23g)'%3EFX%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%23020B18' rx='80'/%3E%3Cpolygon points='256,32 480,144 480,368 256,480 32,368 32,144' fill='%23020B18' stroke='%2300E5FF' stroke-width='6'/%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='0'%3E%3Cstop offset='0' stop-color='%2300E5FF'/%3E%3Cstop offset='1' stop-color='%2300FF87'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ctext x='256' y='300' text-anchor='middle' font-family='monospace' font-size='150' font-weight='900' fill='url(%23g)'%3EFX%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Live Signals", "url": "/?screen=signals" },
+    { "name": "TradingView Sync", "url": "/?screen=tv" },
+    { "name": "ICT/SMC Analysis", "url": "/?screen=smc" },
+    { "name": "AI Chat", "url": "/?screen=ai" }
+  ]
+}
